@@ -1,0 +1,11 @@
+{
+  "name": "solana-1h-bars-20261216",
+  "version": "1.0.0",
+  "description": "Median-gated relative strength bot for hourly Solana bars on make.fun",
+  "type": "module",
+  "main": "main.ts",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
